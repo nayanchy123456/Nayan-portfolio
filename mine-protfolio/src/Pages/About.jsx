@@ -4,7 +4,13 @@ import "./About.css";
 import { motion, AnimatePresence } from "framer-motion";
 import ProfilePic from "../assets/personalPicture.jpeg";
 import SocialLinks from "../Components/SocialLinks";
-import { FaDownload, FaAward, FaBriefcase, FaArrowDown, FaAws } from "react-icons/fa";
+import {
+  FaDownload,
+  FaAward,
+  FaBriefcase,
+  FaArrowDown,
+  FaAws,
+} from "react-icons/fa";
 import { SiSpring } from "react-icons/si";
 
 const About = () => {
@@ -35,15 +41,17 @@ const About = () => {
       >
         <h2>About Me</h2>
         <p>
-          I'm a Final Year Undergraduate student completing my last semester on
-          Bachelor of Engineering in Information Technology (BEIT). As a passionate
-          Java developer, I focus on creating robust and scalable applications.
+          I have completed my Bachelor of Engineering in Information Technology
+          (BEIT) and am a registered engineer with the Nepal Engineering Council
+          (NEC). As a passionate Backend developer, I specialize in building
+          robust, scalable, and efficient applications, with a strong interest
+          in software development and emerging technologies.
         </p>
 
         <h3>My Approach</h3>
         <p className="philosophy">
-          I believe in building solutions that prioritize user experience and solve
-          real-world problems through clean, maintainable code.
+          I believe in building solutions that prioritize user experience and
+          solve real-world problems through clean, maintainable code.
         </p>
 
         <h3>Personal Interests</h3>
@@ -70,21 +78,25 @@ const About = () => {
         <div className="tech-overview">
           <div className="tech-category">
             <h4>Frontend Development</h4>
-            <p>React JS, HTML5, CSS3, JavaScript</p>
+            <p>React JS, Next.js, HTML5, CSS3, JavaScript, TypeScript</p>
           </div>
           <div className="tech-category">
             <h4>Backend Development</h4>
-            <p>Java, Spring Boot, MySQL</p>
+            <p>Java, Spring Boot,Node.js, Python, Django, MongoDB, PostgreSQL MySQL</p>
           </div>
           <div className="tech-category">
             <h4>Cloud & Tools</h4>
-            <p>AWS Cloud Services</p>
+            <p>AWS Cloud Services, Redis</p>
+            <p>Docker</p>
           </div>
         </div>
 
         <div className="skills-redirect">
           <FaArrowDown className="arrow-icon" />
-          <p>View my complete tech stack with detailed proficiency in the Skills section below</p>
+          <p>
+            View my complete tech stack with detailed proficiency in the Skills
+            section below
+          </p>
         </div>
       </motion.div>
     ),

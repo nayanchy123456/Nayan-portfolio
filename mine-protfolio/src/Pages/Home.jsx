@@ -45,7 +45,7 @@ const Home = ({ darkMode }) => {
             <SimpleTypewriter
               words={[
                 "Fullstack Developer",
-                "Java Enthusiast",
+                "Backend Engineer",
               ]}
               loop={true}
               cursor
@@ -57,7 +57,7 @@ const Home = ({ darkMode }) => {
           </h2>
 
           <p className="intro-text">
-            I am a Java enthusiast and full-stack developer who believes technology's highest purpose is to solve tangible human problems.
+            I am a full-stack developer who believes technology's highest purpose is to solve tangible human problems.
           </p>
 
           <div className="button-group">
