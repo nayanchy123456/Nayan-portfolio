@@ -8,7 +8,7 @@ const SocialLinks = () => {
       <a href="https://github.com/nayanchy123456" target="_blank" rel="noreferrer">
         <FaGithub />
       </a>
-      <a href="https://www.linkedin.com/in/nayan-chaudhary-99b126317/" target="_blank" rel="noreferrer">
+      <a href="https://www.linkedin.com/in/er-nayan-chaudhary-99b126317/" target="_blank" rel="noreferrer">
         <FaLinkedin />
       </a>
       <a href="https://www.instagram.com/nayan._.chaudhary/" target="_blank" rel="noreferrer">

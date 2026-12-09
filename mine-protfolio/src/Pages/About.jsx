@@ -11,29 +11,31 @@ import {
   FaArrowDown,
   FaAws,
 } from "react-icons/fa";
-import { SiSpring } from "react-icons/si";
 
 const About = () => {
   const [activeTab, setActiveTab] = useState("bio");
 
   const handleResumeDownload = () => {
     // Opens resume in a new tab instead of downloading
-    const resumeUrl = "/Nayan_resume.pdf";
+    const resumeUrl = "/Nayan_FullStack_Developer_Resume.pdf";
     window.open(resumeUrl, "_blank");
   };
 
   const handleCertificateView = (certificateType) => {
-    // Add your certificate image paths or URLs here
-    if (certificateType === "aws") {
-      window.open("aws_cloud_certificate.pdf", "_blank");
-    } else if (certificateType === "nea") {
-      window.open("nea_certificate.pdf", "_blank");
+    const files = {
+      aws: "/aws_cloud_certificate.pdf",
+      nea: "/nea_certificate.pdf",
+      Mourisys: "/Nayan_chaudhary_experience_certificate_2026.pdf",
+    };
+    if (files[certificateType]) {
+      window.open(files[certificateType], "_blank");
     }
   };
 
   const tabContent = {
     bio: (
       <motion.div
+        key="bio"
         initial={{ opacity: 0, x: 20 }}
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: -20 }}
@@ -64,6 +66,7 @@ const About = () => {
     ),
     skills: (
       <motion.div
+        key="skills"
         initial={{ opacity: 0, x: 20 }}
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: -20 }}
@@ -82,12 +85,14 @@ const About = () => {
           </div>
           <div className="tech-category">
             <h4>Backend Development</h4>
-            <p>Java, Spring Boot,Node.js, Python, Django, MongoDB, PostgreSQL MySQL</p>
+            <p>
+              Java, Spring Boot, Node.js, Python, Django, MongoDB, PostgreSQL,
+              MySQL
+            </p>
           </div>
           <div className="tech-category">
             <h4>Cloud & Tools</h4>
-            <p>AWS Cloud Services, Redis</p>
-            <p>Docker</p>
+            <p>AWS Cloud Services, Redis, Docker</p>
           </div>
         </div>
 
@@ -102,6 +107,7 @@ const About = () => {
     ),
     experience: (
       <motion.div
+        key="experience"
         initial={{ opacity: 0, x: 20 }}
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: -20 }}
@@ -109,11 +115,26 @@ const About = () => {
       >
         <h2>Experience & Achievements</h2>
 
+         <div className="experience-item">
+          <div className="experience-header">
+            <FaBriefcase className="experience-icon" />
+            <div>
+              <h3>Associate Full Stack Developer</h3>
+              <h4>Mourisys Software Pvt.Ltd</h4>
+            </div>
+          </div>
+          <p className="experience-description">
+            Worked as an Associate Full Stack Developer, building and
+            maintaining web applications across the frontend and backend,
+            collaborating with the team to deliver clean, scalable features.
+          </p>
+        </div>
+
         <div className="experience-item">
           <div className="experience-header">
             <FaBriefcase className="experience-icon" />
             <div>
-              <h3>Web Development Intern</h3>
+              <h3>Full Stack Development Intern</h3>
               <h4>Nepal Electricity Authority</h4>
             </div>
           </div>
@@ -125,7 +146,7 @@ const About = () => {
         </div>
 
         <div className="certifications">
-          <h3>Certifications</h3>
+          <h3>Certifications & Experience Letters</h3>
           <div className="cert-grid">
             <div className="cert-card">
               <FaAws className="cert-icon aws-icon" />
@@ -137,12 +158,24 @@ const About = () => {
                 <FaAward /> View Certificate
               </button>
             </div>
+
             <div className="cert-card">
               <FaBriefcase className="cert-icon nea-icon" />
               <h4>NEA Internship Certificate</h4>
               <button
                 className="view-cert-btn"
                 onClick={() => handleCertificateView("nea")}
+              >
+                <FaAward /> View Certificate
+              </button>
+            </div>
+
+            <div className="cert-card">
+              <FaBriefcase className="cert-icon job-icon" />
+              <h4>Job Experience Certificate</h4>
+              <button
+                className="view-cert-btn"
+                onClick={() => handleCertificateView("Mourisys")}
               >
                 <FaAward /> View Certificate
               </button>
